@@ -5,7 +5,7 @@
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,react,php,laravel,mysql,mongodb,python,c,git,github,vscode,docker,postman" alt="Technologies and development tools" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,react,php,laravel,mysql,mongodb,python,c,git,github,vscode,docker,rabbitmq,postman" alt="Technologies and development tools" />
 </p>
 
 ---
