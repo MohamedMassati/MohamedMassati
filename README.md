@@ -1,4 +1,4 @@
-# Hi there, I'm Mohamed Massati 👋
+# Hi there, I'm Mohamed Massati
 
 ### 💻 Full-Stack Web Developer
 
